@@ -4,5 +4,18 @@
 	--font-sans: var(--font-fira-sans), ui-sans-serif, system-ui;
 	--color-background: #0b0f13;
 	--color-foreground: #f5f5fa;
-	--color-primary: #155dfc;
+	--color-primary: #2b7fff;
+}
+
+@layer base {
+	*,
+	::before,
+	::after {
+		box-sizing: border-box;
+	}
+	*:focus,
+	*:focus-visible {
+		outline: none !important;
+		box-shadow: none !important;
+	}
 }

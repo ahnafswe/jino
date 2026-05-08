@@ -1,6 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Fira_Sans } from "next/font/google";
 import "./globals.css";
+import { ClerkProvider } from "@clerk/nextjs";
+import { QueryProvider } from "@/providers/QueryProvider";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 
 const firaSans = Fira_Sans({
 	subsets: ["latin"],
@@ -32,7 +36,7 @@ export const metadata: Metadata = {
 	openGraph: {
 		type: "website",
 		locale: "en_US",
-		url: "https://jino.vercel.app",
+		url: "https://jino-ai.vercel.app",
 		siteName: "Jino",
 		title: "Jino",
 		description: "Built for speed and technical accuracy.",
@@ -60,15 +64,21 @@ export default function RootLayout({
 	children: React.ReactNode;
 }>) {
 	return (
-		<html
-			lang="en"
-			className="h-full scroll-smooth dark"
-		>
-			<body
-				className={`${firaSans.variable} font-sans min-h-full bg-background text-foreground antialiased`}
+		<ClerkProvider>
+			<html
+				lang="en"
+				className="h-full scroll-smooth"
 			>
-				{children}
-			</body>
-		</html>
+				<body
+					className={`${firaSans.variable} min-h-full bg-background text-foreground antialiased`}
+				>
+					<QueryProvider>
+						<Navbar />
+						<main className="min-h-[calc(100vh-64px)]">{children}</main>
+						<Footer />
+					</QueryProvider>
+				</body>
+			</html>
+		</ClerkProvider>
 	);
 }
