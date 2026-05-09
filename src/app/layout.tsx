@@ -3,8 +3,6 @@ import { Fira_Sans } from "next/font/google";
 import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 import { QueryProvider } from "@/providers/QueryProvider";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
 
 const firaSans = Fira_Sans({
 	subsets: ["latin"],
@@ -58,7 +56,7 @@ export const metadata: Metadata = {
 	robots: "index, follow",
 };
 
-export default function RootLayout({
+export default function AppLayout({
 	children,
 }: Readonly<{
 	children: React.ReactNode;
@@ -72,11 +70,7 @@ export default function RootLayout({
 				<body
 					className={`${firaSans.variable} min-h-full bg-background text-foreground antialiased`}
 				>
-					<QueryProvider>
-						<Navbar />
-						<main className="min-h-[calc(100vh-64px)]">{children}</main>
-						<Footer />
-					</QueryProvider>
+					<QueryProvider>{children}</QueryProvider>
 				</body>
 			</html>
 		</ClerkProvider>

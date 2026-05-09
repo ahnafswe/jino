@@ -41,13 +41,13 @@ export function Navbar() {
 							Home
 						</Link>
 						<Link
-							href="#pricing"
+							href="/pricing"
 							className="text-gray-300 hover:text-primary transition-colors font-medium"
 						>
 							Pricing
 						</Link>
 						<Link
-							href="#docs"
+							href="/docs"
 							className="text-gray-300 hover:text-primary transition-colors font-medium"
 						>
 							Docs
@@ -57,13 +57,21 @@ export function Navbar() {
 					{/* Desktop Auth Buttons */}
 					<div className="hidden md:flex items-center space-x-4">
 						{isAuthenticated ? (
-							<UserButton
-								appearance={{
-									elements: {
-										avatarBox: "size-9!",
-									},
-								}}
-							/>
+							<>
+								<UserButton
+									appearance={{
+										elements: {
+											avatarBox: "size-9!",
+										},
+									}}
+								/>
+								<Link
+									href="/chat"
+									className="bg-primary hover:bg-primary/90 px-6 py-2 rounded-lg font-medium transition-colors"
+								>
+									Chat
+								</Link>
+							</>
 						) : (
 							<>
 								<Link
@@ -103,14 +111,21 @@ export function Navbar() {
 								Home
 							</Link>
 							<Link
-								href="#pricing"
+								href="/chat"
+								className="text-gray-700 hover:text-primary transition-colors font-medium"
+								onClick={() => setIsMenuOpen(false)}
+							>
+								Chat
+							</Link>
+							<Link
+								href="/pricing"
 								className="text-gray-700 hover:text-primary transition-colors font-medium"
 								onClick={() => setIsMenuOpen(false)}
 							>
 								Pricing
 							</Link>
 							<Link
-								href="#docs"
+								href="/docs"
 								className="text-gray-700 hover:text-primary transition-colors font-medium"
 								onClick={() => setIsMenuOpen(false)}
 							>

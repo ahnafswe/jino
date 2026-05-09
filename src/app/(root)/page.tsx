@@ -1,5 +1,3 @@
-import { auth } from "@clerk/nextjs/server";
-import { redirect } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -338,20 +336,16 @@ export default async function Home() {
 				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 					<div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
 						<div className="text-white">
-							<div className="text-4xl font-bold mb-2">10M+</div>
-							<div className="text-blue-100">Lines of Code Analyzed</div>
+							<div className="text-4xl font-bold mb-2">10+</div>
+							<div className="text-blue-100">Active Users</div>
 						</div>
 						<div className="text-white">
-							<div className="text-4xl font-bold mb-2">50K+</div>
-							<div className="text-blue-100">Active Developers</div>
-						</div>
-						<div className="text-white">
-							<div className="text-4xl font-bold mb-2">99.9%</div>
+							<div className="text-4xl font-bold mb-2">97%</div>
 							<div className="text-blue-100">Uptime</div>
 						</div>
 						<div className="text-white">
-							<div className="text-4xl font-bold mb-2">&lt;100ms</div>
-							<div className="text-blue-100">Average Response Time</div>
+							<div className="text-4xl font-bold mb-2">&lt;900ms</div>
+							<div className="text-blue-100">Avg. Response Time</div>
 						</div>
 					</div>
 				</div>

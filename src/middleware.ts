@@ -10,14 +10,14 @@ export default clerkMiddleware(async (auth, req) => {
 		await auth.protect();
 	}
 
-	// Redirect authenticated users away from auth pages
-	if (isAuthRoute(req)) {
-		const { userId } = await auth();
-		if (userId) {
-			const dashboardUrl = new URL("/dashboard", req.url);
-			return Response.redirect(dashboardUrl);
-		}
-	}
+  // Redirect authenticated users away from auth pages
+  if (isAuthRoute(req)) {
+    const { userId } = await auth()
+    if (userId) {
+      const chatUrl = new URL('/chat', req.url)
+      return Response.redirect(chatUrl)
+    }
+  }
 });
 
 export const config = {
