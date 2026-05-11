@@ -1,5 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+	title: "Explore",
+	description:
+		"A high-performance, analytical AI assistant engineered for precision and technical excellence. Built for developers who demand accuracy and efficiency.",
+};
 import {
 	Code,
 	Zap,
@@ -333,19 +340,19 @@ export default async function Home() {
 
 			{/* Stats Section */}
 			<section className="py-20 bg-primary">
-				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-					<div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+				<div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+					<div className="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
 						<div className="text-white">
 							<div className="text-4xl font-bold mb-2">10+</div>
-							<div className="text-blue-100">Active Users</div>
+							<div className="text-lg text-gray-100">Active Users</div>
 						</div>
 						<div className="text-white">
 							<div className="text-4xl font-bold mb-2">97%</div>
-							<div className="text-blue-100">Uptime</div>
+							<div className="text-lg text-gray-100">Uptime</div>
 						</div>
 						<div className="text-white">
 							<div className="text-4xl font-bold mb-2">&lt;900ms</div>
-							<div className="text-blue-100">Avg. Response Time</div>
+							<div className="text-lg text-gray-100">Avg. Response Time</div>
 						</div>
 					</div>
 				</div>
@@ -379,7 +386,10 @@ export default async function Home() {
 			</section>
 
 			{/* FAQ Section */}
-			<section className="py-20 bg-gray-800">
+			<section
+				id="faq"
+				className="py-20 bg-gray-800"
+			>
 				<div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
 					<div className="text-center mb-16">
 						<h2 className="text-4xl font-bold text-white mb-4">

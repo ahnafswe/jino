@@ -49,14 +49,6 @@ export function Footer() {
 							</li>
 							<li>
 								<Link
-									href="/docs"
-									className="text-gray-400 hover:text-primary transition-colors"
-								>
-									Documentation
-								</Link>
-							</li>
-							<li>
-								<Link
 									href="/chat"
 									className="text-gray-400 hover:text-primary transition-colors"
 								>

@@ -46,12 +46,6 @@ export function Navbar() {
 						>
 							Pricing
 						</Link>
-						<Link
-							href="/docs"
-							className="text-gray-300 hover:text-primary transition-colors font-medium"
-						>
-							Docs
-						</Link>
 					</div>
 
 					{/* Desktop Auth Buttons */}
@@ -123,13 +117,6 @@ export function Navbar() {
 								onClick={() => setIsMenuOpen(false)}
 							>
 								Pricing
-							</Link>
-							<Link
-								href="/docs"
-								className="text-gray-700 hover:text-primary transition-colors font-medium"
-								onClick={() => setIsMenuOpen(false)}
-							>
-								Docs
 							</Link>
 
 							{!isAuthenticated && (
